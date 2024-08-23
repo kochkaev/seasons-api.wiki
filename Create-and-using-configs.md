@@ -7,14 +7,14 @@ First of all, when you start the server, you must register the configs. <br>
 
 To register a config, you must call `Config.regModConfig(Config modConfig)` passing it an instance of the Config class as an argument. In turn, to create an instance you must call the constructor, passing it as arguments the ID of the mod, which you will use later to interact with configs, and default language.<br>
 ```java
-Config.regModConfig(new Config("Your Mod ID", "EN_us"));
+Config.regModConfig(new Config("Your Mod ID", "en_US"));
 ```
 
 To register the config files it is necessary to register the corresponding instances of TXTConfigObject class:<br>
 ```java
 Config.getModConfig("Your Mod ID").registerConfigObject(instanceOfTXTConfigObject);
 ```
-Or you can automatically register all instances of TXTConfigObject in some package.
+Or you can automatically register all instances of TXTConfigObject from some package.
 
 
 ***
@@ -62,6 +62,6 @@ TXTConfigObject lang = Config.getModConfig("Mod ID").getLang();
 
 To get data from an instance of TXTConfigObject, you can use:
 * `getString(String key)` - to get String value.
-* `getInt(String key)` - to get parsed to Int String value.
-* `getLong(String key)` - to get parsed to Long String value.
-* `getBoolean(String key)` - to get parsed to Boolean String value.
+* `getInt(String key)` - to get parsed to Integer value.
+* `getLong(String key)` - to get parsed to Long value.
+* `getBoolean(String key)` - to get parsed to Boolean value.
