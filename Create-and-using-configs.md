@@ -1,3 +1,6 @@
+# Configs and Langs
+
+## Register Mod
 First of all, when you start the server, you must register the configs. <br>
 `ru.kochkaev.api.seasons.config.Config` <br>
 
@@ -8,6 +11,7 @@ To register a config, you must call Config.regModConfig passing it an instance o
 ***
 
 
+## Create config files
 `ru.kochkaev.api.seasons.object.TXTConfigObject`
 
 To create config files, you need to create instances of the TXTConfigObject class.<br>
@@ -25,3 +29,19 @@ For generating you can use protected methods:
  * `addVoid()` - adds void line to the file.
  * `addValue(String key, String value)` - adds to the file a line with a value that can be changed by the user in the file (in the format 'key: "value"').
  * `addValueAndCommentDefault(String key, String value)` - adds to the file a line with a value that can be changed by the user in the file and a comment with default value (in the format 'key: "value" # | default: "value"').
+
+
+***
+
+
+## Read data from configs
+To get an instance of TXTConfigObject with data read from a config file<br>
+`Config.getModConfig("Mod ID").getConfig()`<br>
+To get an instance with data read from the lang file (an instance with data from the file for the currently installed language or default language is returned)<br>
+`Config.getModConfig("Mod ID").getLang()`<br>
+
+To get data from an instance of TXTConfigObject, you can use:
+* `getString(String key)` - to get String value.
+* `getInt(String key)` - to get parsed to Int String value.
+* `getLong(String key)` - to get parsed to Long String value.
+* `getBoolean(String key)` - to get parsed to Boolean String value.
