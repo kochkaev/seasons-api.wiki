@@ -7,6 +7,10 @@ First of all, when you start the server, you must register the configs. <br>
 To register a config, you must call Config.regModConfig passing it an instance of the Config class as an argument. In turn, to create an instance you must call the constructor, passing it as arguments the ID of the mod, which you will use later to interact with configs, and default language.<br>
 `Config.regModConfig(new Config("Your Mod ID", "EN_us"));`
 
+To register the config files it is necessary to register the corresponding instances of TXTConfigObject class:<br>
+`Config.getModConfig("Your Mod ID").registerConfigObject(instanceOfTXTConfigObject);` <br>
+or you can automatically register all instances of TXTConfigObject in some package.
+
 
 ***
 
