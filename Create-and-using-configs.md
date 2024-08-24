@@ -53,7 +53,7 @@ public class YourConfig extends TXTConfigObject {
         super("Your Mod ID", "config", "config");
     }
     public void generate() {
-        addString("# Example config file\n#");
+        addString("# Example config file\n#\n");
         addVoid();
         addComment("Test value 1");
         addValue("value1", "example");
