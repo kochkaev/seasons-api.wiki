@@ -33,7 +33,7 @@ TXTConfigObject yourConfig = new TXTConfigObject( ... ) { ... };
 After creating an instance, you need to pass to the super class: mod ID you specified when registering configs, file name (if you create a language file, its name must match the language name) and file type (“config” or “lang”).
 ```java
 // Create constructor in your class
-public YourConfig() { super("Your Mod ID", "EN_us", "lang"); }
+public YourConfig() { super("Your Mod ID", "en_US", "lang"); }
 // Or, if you creating anonymous class
 TXTConfigObject yourConfig = new TXTConfigObject("Your Mod ID", "config", "config") { ... };
 ```
@@ -69,7 +69,7 @@ public class YourConfig extends TXTConfigObject {
 # Test value 1
 value1: "example"
 # Test value 2
-value2: 0 # | default: "0"
+value2: "0" # | default: "0"
 ```
 
 
