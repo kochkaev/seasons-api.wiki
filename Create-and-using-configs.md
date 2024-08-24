@@ -39,12 +39,38 @@ TXTConfigObject yourConfig = new TXTConfigObject("Your Mod ID", "config", "confi
 ```
 
 Your instance must implement method `public void generate() { ... }` to generate contents of the config file.
-For generating you can use protected methods:
+To generate contents you can use protected methods:
  * `addString(String str)` - adds the text written in String to the file.
  * `addСomment(String str)` - adds comment line to the file ("#" symbol insert automaticly).
  * `addVoid()` - adds void line to the file.
  * `addValue(String key, String value)` - adds to the file a line with a value that can be changed by the user in the file (in the format 'key: "value"').
  * `addValueAndCommentDefault(String key, String value)` - adds to the file a line with a value that can be changed by the user in the file and a comment with default value (in the format 'key: "value" # | default: "value"').
+
+For Example:
+```java
+public class YourConfig extends TXTConfigObject {
+    public YourConfig() {
+        super("Your Mod ID", "config", "config");
+    }
+    public void generate() {
+        addString("# Example config file\n#");
+        addVoid();
+        addComment("Test value 1");
+        addValue("value1", "example");
+        addComment("Test value 2");
+        addValueAndCommentDefault("value2", "0");
+    }
+}
+```
+```txt
+# Example config file
+#
+
+# Test value 1
+value1: "example"
+# Test value 2
+value2: 0 # | default: "0"
+```
 
 
 ***
