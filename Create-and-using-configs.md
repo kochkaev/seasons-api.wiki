@@ -1,11 +1,12 @@
 # Configs and Langs
 
-## Register Mod
-
-First of all, when you start the server, you must register the configs. <br>
 `ru.kochkaev.api.seasons.service.Config` <br>
 `ru.kochkaev.api.seasons.object.ConfigObject` <br>
 `ru.kochkaev.api.seasons.object.TXTConfigObject`
+
+## Register Mod
+
+First of all, when you start the server, you must register the configs. <br>
 
 To register a config, you must call `Config.regModConfig(ConfigObject modConfig)` passing it an instance of the ConfigObject class as an argument. In turn, to create an instance you must call the constructor, passing it as arguments the ID of the mod, which you will use later to interact with configs, and default language.<br>
 ```java
