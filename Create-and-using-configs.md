@@ -25,8 +25,6 @@ Or, if it is lang file:<br>
 `./config/Seasons/<Mod ID>/lang/<filename>.txt`
 
 
-***
-
 
 ## Create config files
 
@@ -80,8 +78,6 @@ value1: "example"
 value2: "0" # | default: "0"
 ```
 
-
-***
 
 
 ## Read data from configs
