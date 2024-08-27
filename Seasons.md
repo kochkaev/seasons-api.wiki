@@ -80,7 +80,7 @@ You can interact with season, uses `setEnabled(Boolean enabled)` to toggle the e
 
 # Season service
 
-Season service stores all seasons and makes it easy to interact with them
+Season service stores all seasons and makes it easy to interact with them.
 
 ### Get specific season
 To get the object of a specific season you can use this method:<br>
@@ -103,7 +103,7 @@ SeasonObject randomSeason = Season.getRandomSeason();
 ### Get currently set season
 To get the object of the currently set season you can use this method:<br>
 ```java
-SeasonObject randomSeason = Season.getCurrent();
+SeasonObject currentSeason = Season.getCurrent();
 ```
 
 ### Set season
