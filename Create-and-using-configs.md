@@ -1,8 +1,8 @@
-# Configs and Langs
-
 `ru.kochkaev.api.seasons.service.Config` <br>
 `ru.kochkaev.api.seasons.object.ConfigObject` <br>
 `ru.kochkaev.api.seasons.object.TXTConfigObject`
+
+# Configs and Langs
 
 ## Register Mod
 
