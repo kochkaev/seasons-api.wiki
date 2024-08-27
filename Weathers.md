@@ -1,7 +1,7 @@
 `ru.kochkaev.api.seasons.object.WeatherObject` <br>
 `ru.kochkaev.api.seasons.service.Weather`
 
-# Create season
+# Create weather
 
 ## Create object
 
