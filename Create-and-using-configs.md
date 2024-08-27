@@ -59,6 +59,7 @@ public class YourConfig extends TXTConfigObject {
     public YourConfig() {
         super("Your Mod ID", "config", "config");
     }
+    @Override
     public void generate() {
         addString("# Example config file\n#\n");
         addVoid();
