@@ -81,7 +81,7 @@ public class YourWeather extends WeatherObject {
 # Using weather
 
 ### Get weather info
-You can use some methods to get any info about your season:
+You can use some methods to get any info about your weather:
 - `getId()` - get ID of this weather.
 - `getName()` - get the display name of this weather (result of lambda expression).
 - `getChance()` - get chance of this weather set.
