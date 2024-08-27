@@ -1,4 +1,4 @@
-`ru.kochkaev.api.seasons.object.SeasonObject`
+`ru.kochkaev.api.seasons.object.SeasonObject` <br>
 `ru.kochkaev.api.seasons.service.Season`
 
 # Create season
