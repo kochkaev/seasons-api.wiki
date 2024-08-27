@@ -80,6 +80,8 @@ You can interact with season, uses `setEnabled(Boolean enabled)` to toggle the e
 
 # Season service
 
+Season service stores all seasons and makes it easy to interact with them
+
 ### Get specific season
 To get the object of a specific season you can use this method:<br>
 ```java
