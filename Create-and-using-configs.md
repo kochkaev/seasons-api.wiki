@@ -1,13 +1,15 @@
 # Configs and Langs
 
 ## Register Mod
+
 First of all, when you start the server, you must register the configs. <br>
-`ru.kochkaev.api.seasons.config.Config` <br>
+`ru.kochkaev.api.seasons.service.Config` <br>
+`ru.kochkaev.api.seasons.object.ConfigObject` <br>
 `ru.kochkaev.api.seasons.object.TXTConfigObject`
 
-To register a config, you must call `Config.regModConfig(Config modConfig)` passing it an instance of the Config class as an argument. In turn, to create an instance you must call the constructor, passing it as arguments the ID of the mod, which you will use later to interact with configs, and default language.<br>
+To register a config, you must call `Config.regModConfig(ConfigObject modConfig)` passing it an instance of the ConfigObject class as an argument. In turn, to create an instance you must call the constructor, passing it as arguments the ID of the mod, which you will use later to interact with configs, and default language.<br>
 ```java
-Config.regModConfig(new Config("Your Mod ID", "en_US"));
+Config.regModConfig(new ConfigObject("Your Mod ID", "en_US"));
 ```
 
 To register the config files it is necessary to register the corresponding instances of TXTConfigObject class:<br>
@@ -15,6 +17,11 @@ To register the config files it is necessary to register the corresponding insta
 Config.getModConfig("Your Mod ID").registerConfigObject(instanceOfTXTConfigObject);
 ```
 Or you can automatically register all instances of TXTConfigObject from some package.
+
+Config files are saved in the path: <br>
+`./config/Seasons/<Mod ID>/<filename>.txt`<br>
+Or, if it is lang file:<br>
+`./config/Seasons/<Mod ID>/lang/<filename>.txt`
 
 
 ***
@@ -79,6 +86,8 @@ value2: "0" # | default: "0"
 ## Read data from configs
 To get an instance of TXTConfigObject with data read from a config file<br>
 ```java
+TXTConfigObject config = Config.getModConfig("Mod ID").getConfig("filename");
+// Or, if you have one thing config file (returns first config file of all registered in that mod)
 TXTConfigObject config = Config.getModConfig("Mod ID").getConfig();
 ```
 To get an instance with data read from the lang file (an instance with data from the file for the currently installed language or default language is returned)<br>
@@ -90,4 +99,30 @@ To get data from an instance of TXTConfigObject, you can use:
 * `getString(String key)` - to get String value.
 * `getInt(String key)` - to get parsed to Integer value.
 * `getLong(String key)` - to get parsed to Long value.
+* `getFloat(String key)` - to get parsed to Float value.
+* `getDouble(String key)` - to get parsed to Double value.
 * `getBoolean(String key)` - to get parsed to Boolean value.
+
+
+***
+
+
+# Current state config
+
+The current state config is a json config that stores data that changes during the game. <br>
+It is saved at `./config/Seasons/current.json`
+
+Read and write that is very simple!
+
+### Read
+
+You can use following method to get data from the current state config:
+```java
+String value = Config.getCurrent("key");
+```
+
+### Write
+And you can use following method to write data to the current state config:
+```java
+Config.writeCurrent("key", "value");
+```
