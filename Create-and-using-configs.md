@@ -54,6 +54,7 @@ To generate contents you can use protected methods:
 
 For Example:
 ```java
+import ru.kochkaev.api.seasons.object.TXTConfigObject;
 public class YourConfig extends TXTConfigObject {
     public YourConfig() {
         super("Your Mod ID", "config", "config");
