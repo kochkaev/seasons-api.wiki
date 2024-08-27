@@ -10,7 +10,7 @@ A weather is created in the same way as a season, only this time you need to ext
 // Create new class
 public class YourWeather extends WeatherObject{ ... } 
 // Or create new anonymous class
-SeasonObject yourWeather = new WeatherObject( ... ) { ... };
+WeatherObject yourWeather = new WeatherObject( ... ) { ... };
 ```
 
 After creating an instance, you need to pass to the super class: weather ID, which you will use in the future to receive this weather, weather display name (is set by a lambda expression for dynamic change if necessary, for example, when changing the language), raining and thundering of a weather (can be null if it should inherit from the previous weather; be careful, Minecraft may crashes if that values in this and previous weather is equals null), chance of set this weather (0 if this weather must not be set automatically), list of all seasons in which this weather is available, and is this weather nightly (true or false, can be null if this weather must not be set automatically).
@@ -102,8 +102,8 @@ You can interact with weather, uses `setEnabled(Boolean enabled)` to toggle the 
 
 Weather service stores all weathers and makes it easy to interact with them.
 
-### Get specific weather
-To get the object of a specific weather you can use this method:<br>
+### Get particular weather
+To get the object of a particular weather you can use this method:<br>
 ```java
 WeatherObject yourWeather = Weather.getWeatherByID("yourWeatherID");
 ```
