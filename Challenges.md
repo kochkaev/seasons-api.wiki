@@ -66,7 +66,7 @@ To create your challenge logic, you can use some protected methods inherited fro
 - `giveEffect(ServerPlayerEntity player, RegistryEntry<StatusEffect> effect, int duration, int amplifier)` - gives a specific effect to a specific player at a specific duration and amplifier with particle concealment (you can pick effects from `net.minecraft.entity.effect.StatusEffects`).
 - `giveEffect(ServerPlayerEntity player, RegistryEntry<StatusEffect> effect, int amplifier)` - gives a certain effect permanently to a certain player with 
  a certain amplifier and particle concealment (you can pick effects from `net.minecraft.entity.effect.StatusEffects`).
-- `giveEffect(ServerPlayerEntity player, RegistryEntry<StatusEffect> effect)` - gives a certain effect permanently to a certain player with a first level amplifier with particle concealment (you can pick effects from `net.minecraft.entity.effect.StatusEffects`).
+- `giveEffect(ServerPlayerEntity player, RegistryEntry<StatusEffect> effect)` - gives a certain effect permanently to a certain player with a first level of amplifier and particle concealment (you can pick effects from `net.minecraft.entity.effect.StatusEffects`).
 - `removeEffect(ServerPlayerEntity player, RegistryEntry<StatusEffect> effect)` - to remove specific effect from player (you can pick effects from `net.minecraft.entity.effect.StatusEffects`).
 - `spawnParticles(ServerPlayerEntity player, ParticleEffect particles, boolean falling, double offsetY, int count)` - spawn certain particles with certain count and Y offset (you can pick particles from `net.minecraft.particle.ParticleTypes`).
 
